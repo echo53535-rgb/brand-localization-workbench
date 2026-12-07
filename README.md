@@ -84,7 +84,7 @@ flowchart LR
 | 渠道运营 | 海外文案、排期、复制和人工发布链接登记，不展示朋友圈/公众号流程 |
 | 资料与复盘 | 用户资料和实际记录驱动，空白开始，不预填运营成绩 |
 
-**平台记录 ≠ 平台 API 已接入：**IG、Facebook、YouTube 当前手动记录；TikTok 保留 TikHub 适配，需要 Key、权限与真实验证。海外自动发布未接入。
+平台记录 ≠ 平台 API 已接入：IG、Facebook、YouTube 当前手动记录；TikTok 保留 TikHub 适配，需要 Key、权限与真实验证。海外自动发布未接入。
 
 ![空白海外账号页](docs/screenshots/accounts.png)
 ![海外账号添加](docs/screenshots/add-account.png)
